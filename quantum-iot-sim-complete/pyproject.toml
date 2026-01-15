@@ -1,0 +1,19 @@
+[project]
+name = "quantum-iot-sim"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Quantum Secure IoT Simulator — starter implementation"
+
+[project.dependencies]
+qiskit = "^0.45"
+paho-mqtt = "^1.6"
+cryptography = "^40.0"
+pycryptodome = "^3.18"
+fastapi = "^0.95"
+uvicorn = "^0.23"
+pytest = "^7.4"
+pandas = "^2.1"
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
